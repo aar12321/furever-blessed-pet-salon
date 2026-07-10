@@ -1,0 +1,37 @@
+{
+  "business": "FURever Blessed Pet Salon",
+  "vertical": "pet",
+  "category": "Pet groomer",
+  "city": "Indian Trail NC",
+  "slug": "furever-blessed-pet-salon",
+  "art_direction": "Berry pink pet spa; playful editorial",
+  "theme_key": "berry-paw",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#241820",
+    "paper": "#FFF8FA",
+    "accent": "#E91E63",
+    "secondary": "#7E57C2"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(980) 347-5020",
+    "address": "105 Navajo Trl, Indian Trail 28079",
+    "email": "fureverblessedpetsalon@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
